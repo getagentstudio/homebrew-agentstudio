@@ -1,6 +1,6 @@
 cask "agent-studio" do
-  version "0.0.128"
-  sha256 "7d3b828ab1a5079311d0166c9618663576c0bc74ab932c304144bf88b965b553"
+  version "0.0.129"
+  sha256 "a8a56f83267b84e85c3ffe8f0d9c0c7fc4a4d5f040609c1ab056069b132e2904"
 
   url "https://github.com/getagentstudio/agentstudio/releases/download/v#{version}/AgentStudio-v#{version}-macos.zip"
   name "Agent Studio"
